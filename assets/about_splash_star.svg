@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220" role="img" aria-label="Sticker mây màu pastel và cá vàng may mắn">
+  <defs>
+    <filter id="spSh" x="-14%" y="-14%" width="128%" height="132%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#0f3345" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="splashRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B5E68D"/>
+      <stop offset="55%" stop-color="#E8D86B"/>
+      <stop offset="100%" stop-color="#8BE0F2"/>
+    </linearGradient>
+    <linearGradient id="fishBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBB5C"/>
+      <stop offset="55%" stop-color="#F2993D"/>
+      <stop offset="100%" stop-color="#DE6E24"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#spSh)">
+    <!-- Organic wavy splash sticker -->
+    <path d="M52 108 C32 82 54 44 88 54 C98 22 146 20 160 50 C196 36 226 68 206 102 C228 128 206 168 172 158 C154 190 106 190 92 158 C56 172 28 142 52 108 Z"
+          fill="#F5FAF5" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M58 109 C42 86 60 54 91 63 C101 34 142 32 156 59 C187 47 214 74 196 103 C215 126 197 160 167 151 C151 178 111 178 97 150 C65 162 40 137 58 109 Z"
+          fill="none" stroke="url(#splashRim)" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Glossy clay goldfish charm -->
+    <g transform="translate(88 86) rotate(-12)">
+      <path d="M88 30 C112 10 124 14 114 36 C126 52 114 66 88 48 Z" fill="#F7A648" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/>
+      <ellipse cx="52" cy="38" rx="44" ry="28" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="12"/>
+      <path d="M88 30 C112 10 124 14 114 36 C126 52 114 66 88 48 Z" fill="#F28A30"/>
+      <ellipse cx="52" cy="38" rx="44" ry="28" fill="url(#fishBody)"/>
+      <ellipse cx="50" cy="50" rx="28" ry="12" fill="#FFD394" opacity="0.65"/>
+      <path d="M36 22 C44 8 64 8 70 20" fill="#F7B866"/>
+      <path d="M40 24 C48 16 60 16 66 24" fill="#FFFFFF" opacity="0.4"/>
+      <circle cx="28" cy="34" r="5" fill="#231D2A"/>
+      <circle cx="26.5" cy="32.5" r="1.8" fill="#FFFFFF"/>
+      <circle cx="38" cy="44" r="5" fill="#FF7EA8" opacity="0.48"/>
+      <path d="M10 39 Q16 44 21 40" fill="none" stroke="#9B4712" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <!-- Cute sparkle dots -->
+    <path d="M62 56 L66 66 L76 70 L66 74 L62 84 L58 74 L48 70 L58 66 Z" fill="#EC4EC6" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="196" cy="146" r="7" fill="#5CE08C" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+</svg>
