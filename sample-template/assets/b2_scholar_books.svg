@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320" role="img" aria-label="Chồng sách nghiên cứu, kính lúp và cuộn tài liệu">
+  <defs>
+    <filter id="stickerShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0f3345" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="bkTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6DD5E8"/>
+      <stop offset="100%" stop-color="#2D90A8"/>
+    </linearGradient>
+    <linearGradient id="bkLav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A8FF5"/>
+      <stop offset="100%" stop-color="#6458C9"/>
+    </linearGradient>
+    <linearGradient id="bkTang" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBC16E"/>
+      <stop offset="100%" stop-color="#EA893D"/>
+    </linearGradient>
+    <linearGradient id="paperG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#ECE3CE"/>
+    </linearGradient>
+    <linearGradient id="brassG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE49C"/>
+      <stop offset="50%" stop-color="#E5AF49"/>
+      <stop offset="100%" stop-color="#B97D24"/>
+    </linearGradient>
+    <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8FBFF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#9FE3F5" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#stickerShadow)">
+    <!-- White die-cut vinyl silhouette -->
+    <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="44" y="200" width="230" height="58" rx="18"/>
+      <rect x="64" y="148" width="218" height="56" rx="18"/>
+      <rect x="52" y="102" width="196" height="50" rx="16"/>
+      <rect x="86" y="64" width="132" height="44" rx="22" transform="rotate(-6 152 86)"/>
+      <circle cx="256" cy="146" r="46"/>
+      <rect x="278" y="182" width="26" height="72" rx="13" transform="rotate(-38 291 218)"/>
+      <path d="M52 72 L58 88 L74 94 L58 100 L52 116 L46 100 L30 94 L46 88 Z"/>
+    </g>
+
+    <!-- Bottom book: Teal -->
+    <g>
+      <rect x="44" y="202" width="230" height="56" rx="17" fill="url(#bkTeal)"/>
+      <rect x="58" y="213" width="206" height="34" rx="10" fill="url(#paperG)"/>
+      <path d="M68 224 H250 M68 232 H242 M68 240 H248" stroke="#D5CBB5" stroke-width="2" stroke-linecap="round"/>
+      <rect x="44" y="202" width="230" height="16" rx="8" fill="#92E6F2" opacity="0.55"/>
+      <path d="M88 202 V258 H108 V202 Z" fill="#237388" opacity="0.35"/>
+      <!-- Tiny magenta ribbon bookmark -->
+      <path d="M128 246 V282 L138 273 L148 282 V246 Z" fill="#EC4EC6" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Middle book: Lavender -->
+    <g>
+      <rect x="64" y="150" width="218" height="54" rx="17" fill="url(#bkLav)"/>
+      <rect x="78" y="161" width="194" height="32" rx="10" fill="url(#paperG)"/>
+      <path d="M88 172 H258 M88 180 H252" stroke="#D6CBE8" stroke-width="2" stroke-linecap="round"/>
+      <rect x="64" y="150" width="218" height="14" rx="7" fill="#BCB4FF" opacity="0.55"/>
+    </g>
+
+    <!-- Top book: Tangerine -->
+    <g>
+      <rect x="52" y="104" width="196" height="48" rx="15" fill="url(#bkTang)"/>
+      <rect x="66" y="114" width="172" height="28" rx="8" fill="url(#paperG)"/>
+      <path d="M76 124 H228 M76 132 H218" stroke="#E2CFB0" stroke-width="2" stroke-linecap="round"/>
+      <rect x="52" y="104" width="196" height="12" rx="6" fill="#FFDFA4" opacity="0.58"/>
+      <circle cx="96" cy="128" r="6" fill="#E87D32" opacity="0.35"/>
+    </g>
+
+    <!-- Rolled research scroll with magenta bow -->
+    <g transform="rotate(-6 152 86)">
+      <rect x="86" y="64" width="132" height="44" rx="22" fill="url(#paperG)" stroke="#D9CAA8" stroke-width="2"/>
+      <ellipse cx="98" cy="86" rx="10" ry="18" fill="#E6D7BA" stroke="#CBB998" stroke-width="2"/>
+      <path d="M98 76 C93 80 93 92 98 96" fill="none" stroke="#B6A07B" stroke-width="2" stroke-linecap="round"/>
+      <!-- Ribbon -->
+      <rect x="142" y="62" width="18" height="48" rx="5" fill="#EC4EC6"/>
+      <path d="M151 86 C135 72 126 84 143 92" fill="#F272D3" stroke="#C738A5" stroke-width="1.5"/>
+      <path d="M151 86 C167 72 176 84 159 92" fill="#F272D3" stroke="#C738A5" stroke-width="1.5"/>
+      <circle cx="151" cy="86" r="6" fill="#FFF0FB"/>
+    </g>
+
+    <!-- Brass magnifying loupe -->
+    <g>
+      <rect x="278" y="182" width="26" height="72" rx="13" fill="url(#brassG)" stroke="#9C6A1D" stroke-width="1.5" transform="rotate(-38 291 218)"/>
+      <circle cx="256" cy="146" r="46" fill="url(#brassG)" stroke="#A77220" stroke-width="2"/>
+      <circle cx="256" cy="146" r="34" fill="url(#glassG)" stroke="#FFF3CC" stroke-width="2.5"/>
+      <path d="M236 132 C244 120 264 120 272 130" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+      <circle cx="242" cy="158" r="4" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+
+    <!-- Sparkle stars -->
+    <path d="M52 72 L57 86 L71 91 L57 96 L52 110 L47 96 L33 91 L47 86 Z" fill="#F5C947" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M316 84 L319 92 L327 95 L319 98 L316 106 L313 98 L305 95 L313 92 Z" fill="#F2B9BF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="38" cy="148" r="7" fill="#5CE08C" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+</svg>
